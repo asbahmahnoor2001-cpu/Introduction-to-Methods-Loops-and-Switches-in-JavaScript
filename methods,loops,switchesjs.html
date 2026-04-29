@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+
+<html>
+
+<head>
+    <title>Introduction to Methods,Loops and Switches in JavaScript</title>
+</head>
+
+<body>
+    <p id="demo"></p>
+    <script>
+
+var str = "AmAzInG";
+document.write(str.toUpperCase());
+document.write("<br>");
+document.write(str.toLowerCase());
+document.write("<br>");
+document.write(str.startsWith('i'));
+document.write("<br>");
+
+
+var fruits = ["Apple","Watermelon","Banana","Mango","Jack Fruit","Grapes"];
+var text = "";
+var i;
+for (i = 0; i < fruits.length; i++) {
+    text += fruits[i] + "<br>";
+}
+document.getElementById("demo").innerHTML = text;
